@@ -1,11 +1,11 @@
 import { useNavigate } from "react-router-dom";
-import MobileContainer from "../components/MobileContainer";
+
 
 const Welcome = () => {
   const navigate = useNavigate();
 
   return (
-    <MobileContainer>
+
       <div className="welcome-wrapper">
         <div className="welcome-text">
           <h2>Welcome to PopX</h2>
@@ -28,7 +28,7 @@ const Welcome = () => {
           </button>
         </div>
       </div>
-    </MobileContainer>
+
   );
 };
 
