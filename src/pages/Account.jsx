@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import MobileContainer from "../components/MobileContainer";
 
 const Account = () => {
   const user = JSON.parse(localStorage.getItem("popxUser"));
@@ -21,7 +21,7 @@ const Account = () => {
   };
 
   return (
-
+    <MobileContainer>
       <div className="account-wrapper">
         <div className="account-header">Account Settings</div>
 
@@ -55,7 +55,7 @@ const Account = () => {
           </p>
         </div>
       </div>
-
+    </MobileContainer>
   );
 };
 

@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import MobileContainer from "../components/MobileContainer";
 import Input from "../components/Input";
 import { useNavigate } from "react-router-dom";
 
@@ -32,7 +32,7 @@ const Register = () => {
     isNameValid && isPhoneValid && isEmailValid && isPasswordValid;
 
 return (
-
+  <MobileContainer>
     <div className="auth-container">
 
       {/* FORM CONTENT */}
@@ -139,7 +139,7 @@ return (
 
 
     </div>
-
+  </MobileContainer>
 );
 
 };

@@ -1,5 +1,5 @@
 import { useState } from "react";
-
+import MobileContainer from "../components/MobileContainer";
 import Input from "../components/Input";
 import { useNavigate } from "react-router-dom";
 
@@ -18,7 +18,7 @@ const Login = () => {
   const isButtonEnabled = isEmailValid && isPasswordValid;
 
   return (
-
+    <MobileContainer>
       <div className="auth-container">
         <h2 className="login-title">Signin to your PopX account</h2>
 
@@ -74,7 +74,7 @@ const Login = () => {
 </button>
 
       </div>
-
+    </MobileContainer>
   );
 };
 
